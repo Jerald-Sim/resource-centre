@@ -13,12 +13,7 @@ l = [
     ["L003", "HP Pavilion Plus 14", "Yes", ""],
 ]
 
-def count_available(items): 
-    count = 0 
-    for item in items: 
-        if item[2] == "Yes": 
-            count = count + 1 
-    return count
+
 def menu():
     x = -1
     # valid choices are 0 to 4 (0 = Quit)
@@ -29,7 +24,6 @@ def menu():
         print("2. Display available items")
         print("3. Loan item")
         print("4. Return item")
-        print("5. Show how many items are available")
         print("0. Quit")
         x = int(input("Enter your choice >"))
         if not 0 <= x <= 5:
@@ -127,9 +121,6 @@ def go():
                         i[2] = "Yes"
                         i[3] = ""
                         print("Camera", tag, "returned.")
-            elif x == 5: 
-                print("Cameras available:", count_available(c)) 
-                print("Laptops available:", count_available(l))
             elif t == 2:
                 tag = input("Enter asset tag >")
                 for i in l:
