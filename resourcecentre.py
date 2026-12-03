@@ -57,9 +57,11 @@ def go():
     while choice != 0:
 
         if choice == 1:
-
-            print_header("Add an item")
-            print_header("\nItem types:")
+            print("")
+            print("==============================================")
+            print("Add an item")
+            print("==============================================")
+            print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
             item_type = int(input("Enter option to select item type >"))
@@ -77,7 +79,10 @@ def go():
                 print("Invalid item type.")
 
         elif choice == 2:
-            print_header("Display available items")
+            print("")
+            print("==============================================")
+            print("Display available items")
+            print("==============================================")
             for i in cameras:
                 if i[2] == "Yes":
                     print(i[0], i[1])
@@ -86,8 +91,11 @@ def go():
                     print(i[0], i[1])
 
         elif choice == 3:
-            print_header("Loan an item")
-            print_header("\nItem types:")
+            print("")
+            print("==============================================")
+            print("Loan an item")
+            print("==============================================")
+            print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
             item_type = int(input("Enter option to select item type >"))
@@ -119,7 +127,10 @@ def go():
                 print("Invalid item type.")
 
         elif choice == 4:
-            print_header("Return an item")
+            print("")
+            print("==============================================")
+            print("Return an item")
+            print("==============================================")
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
