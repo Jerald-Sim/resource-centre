@@ -148,8 +148,8 @@ def go():
             else:
                 print("Invalid item type.")
         elif choice == 5: 
-            print("Cameras available:", count_available(c)) 
-            print("Laptops available:", count_available(l))
+            print("Cameras available:", count_available(cameras)) 
+            print("Laptops available:", count_available(laptops))
         else:
             print("Invalid choice.")
 
@@ -158,8 +158,6 @@ def go():
     print("Good bye.")
 
 
-def tag_unused():
-    return "___never___"
 
 
 go()
